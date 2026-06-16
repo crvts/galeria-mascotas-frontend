@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>🐾 Registro de Mascotas</title>
+<style>
+body{
+font-family:'Comic Sans MS',sans-serif;
+background:#ffe6f2;
+padding:30px;
+}
+
+.container{
+max-width:600px;
+margin:auto;
+
+}
+
+.card{
+
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 15px #e8a6c1;
+
+}
+
+h1{
+text-align:center;
+color:#d63384;
+
+}
+
+input,select,button{
+width:100%;
+padding:12px;
+margin:8px 0;
+border-radius:10px;
+border:1px solid pink;
+
+}
+button{
+background:#ff69b4;
+color:white;
+border:none;
+font-size:18px;
+cursor:pointer;
+
+
+}
+
+
+button:hover{
+
+background:#d63384;
+
+}
+
+
+table{
+
+width:100%;
+
+margin-top:20px;
+
+background:white;
+
+border-radius:15px;
+
+}
+
+
+th{
+
+background:#ff69b4;
+
+color:white;
+
+padding:10px;
+
+
+}
+
+
+td{
+
+padding:10px;
+
+text-align:center;
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+<div class="card">
+<h1>🐾 Registro de Mascotas</h1>
+<input 
+id="nombre"
+placeholder="Nombre de mascota">
+
+<select id="tipo">
+<option>Perro</option>
+<option>Gato</option>
+<option>Conejo</option>
+<option>Otro</option>
+
+</select>
+
+<input 
+id="edad"
+type="number"
+placeholder="Edad">
+
+<input 
+id="dueno"
+placeholder="Nombre del dueño">
+<button onclick="guardar()">
+
+Registrar Mascota 💗
+
+</button>
+
+<table>
+<thead>
+<tr>
+<th>Nombre</th>
+<th>Tipo</th>
+<th>Edad</th>
+<th>Dueño</th>
+</tr>
+</thead>
+<tbody id="tabla">
+</tbody>
+</table>
+</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
